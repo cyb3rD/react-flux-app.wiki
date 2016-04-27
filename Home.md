@@ -8,7 +8,7 @@ _Common.js Pattern_
 1. Get reference to dependency
 `var dependency = require('/path/to/module-file);`
 
-2. Decalre module
+2. Declare module
 `var myModule = {...}`
 
 3. Expose to others
