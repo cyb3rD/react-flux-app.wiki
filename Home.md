@@ -5,19 +5,12 @@ We will be using **Node.JS** on server-side.
 
 _Common.js Pattern_
 
-`//1. Get reference to dependency`
-
+1. Get reference to dependency
 `var dependency = require('/path/to/module-file);`
 
-`//2. Decalre module`
+2. Decalre module
+`var myModule = {...}`
 
-`var myModule = {`
-
-`...`
-
-`}`
-
-`//3. Expose to others`
-
+3. Expose to others
 `module.exports = myModule;`
 
